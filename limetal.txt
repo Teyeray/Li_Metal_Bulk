@@ -1,0 +1,4 @@
+Abbre	LiFSI	LiPF6	EC	DMC	EMC	FEC
+SMILES	O=S(=O)(F)[N-]S(=O)(=O)F.[Li+]	F[P-](F)(F)(F)(F)F.[Li+]	O=C1OCCO1	COC(=O)OC	CCOC(=O)OC	O=C1OCC(F)O1
+wt	10%	5%	30%	30%	20%	5%
+Molar Ratio	5.35%	3.29%	34.10%	33.33%	19.22%	4.72%

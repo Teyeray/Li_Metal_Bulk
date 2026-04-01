@@ -1,0 +1,493 @@
+[
+    {
+        "Run": "run_00_LiFSI_DME_TTE_(1_1.2_3)",
+        "Density": 1.4556259605952087,
+        "CN_Results": {
+            "LI-DME": {
+                "rmin": 2.75,
+                "CN_first_shell": 4.375308372684911
+            },
+            "LI-TTE": {
+                "rmin": 7.25,
+                "CN_first_shell": 23.93853461201714
+            },
+            "LI-FSI": {
+                "rmin": 2.75,
+                "CN_first_shell": 0.683591734325681
+            }
+        },
+        "Source": "nvt.dcd"
+    },
+    {
+        "Run": "run_01_2M_LiFSI_in_DMSF*",
+        "Density": 1.4025708043181448,
+        "CN_Results": {
+            "LI-DMSF": {
+                "rmin": 2.8500000000000005,
+                "CN_first_shell": 3.573150955180087
+            },
+            "LI-FSI": {
+                "rmin": 2.75,
+                "CN_first_shell": 1.3480892632687413
+            }
+        },
+        "Source": "nvt.dcd"
+    },
+    {
+        "Run": "run_02_3M_LiFSI_in_DMSF*",
+        "Density": 1.4463213782967854,
+        "CN_Results": {
+            "LI-DMSF": {
+                "rmin": 2.8500000000000005,
+                "CN_first_shell": 3.2767786101151235
+            },
+            "LI-FSI": {
+                "rmin": 2.75,
+                "CN_first_shell": 1.617453078026551
+            }
+        },
+        "Source": "nvt.dcd"
+    },
+    {
+        "Run": "run_03_4M_LiFSI_in_DMSF*",
+        "Density": 1.4845550298696735,
+        "CN_Results": {
+            "LI-DMSF": {
+                "rmin": 2.8500000000000005,
+                "CN_first_shell": 2.4115019139838973
+            },
+            "LI-FSI": {
+                "rmin": 2.75,
+                "CN_first_shell": 1.3913965672357638
+            }
+        },
+        "Source": "npt.dcd"
+    },
+    {
+        "Run": "run_04_(1LiFSI-1.2DEE)_BDE=3_2wt",
+        "Density": 1.282574383773277,
+        "CN_Results": {
+            "LI-DEE": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 2.6492573098463716
+            },
+            "LI-BDE": {
+                "rmin": 3.8500000000000005,
+                "CN_first_shell": 1.1246425341322301
+            },
+            "LI-FSI": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 0.784303574194656
+            }
+        },
+        "Source": "npt.dcd"
+    },
+    {
+        "Run": "run_05_(1LiFSI-1.0DEE)_BDE=3_2wt",
+        "Density": 1.3159351143207558,
+        "CN_Results": {
+            "LI-DEE": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 2.38618115503413
+            },
+            "LI-BDE": {
+                "rmin": 3.8500000000000005,
+                "CN_first_shell": 1.4569734278081212
+            },
+            "LI-FSI": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 0.8664040751979957
+            }
+        },
+        "Source": "npt.dcd"
+    },
+    {
+        "Run": "run_06_(1LiFSI-1.2DEE)_BDE=3_2.8wt",
+        "Density": 1.304616590266388,
+        "CN_Results": {
+            "LI-DEE": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 2.274166618906894
+            },
+            "LI-BDE": {
+                "rmin": 4.050000000000001,
+                "CN_first_shell": 2.108250556043328
+            },
+            "LI-FSI": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 0.5871230077064679
+            }
+        },
+        "Source": "npt.dcd"
+    },
+    {
+        "Run": "run_07_(1LiFSI-1.2DEE)_BDE=3_3.3wt",
+        "Density": 1.3150969725238828,
+        "CN_Results": {
+            "LI-DEE": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 2.7592145154518386
+            },
+            "LI-BDE": {
+                "rmin": 3.8500000000000005,
+                "CN_first_shell": 2.0287257100777416
+            },
+            "LI-FSI": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 0.6270040299644746
+            }
+        },
+        "Source": "nvt.dcd"
+    },
+    {
+        "Run": "run_08_(1LiFSI-0.07LiBF4-1.6DEE)_BDE=3_2wt",
+        "Density": 1.1693231258426573,
+        "CN_Results": {
+            "LI-DEE": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 3.4386565203594035
+            },
+            "LI-BDE": {
+                "rmin": 3.75,
+                "CN_first_shell": 0.7110741516496399
+            },
+            "LI-FSI": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 0.5471155030866157
+            },
+            "LI-BF4": {
+                "rmin": 9.95,
+                "CN_first_shell": 2.289026213308995
+            }
+        },
+        "Source": "nvt.dcd"
+    },
+    {
+        "Run": "run_09_(1LiFSI-0.04LiPF6-1.6DEE)_BDE=3_2wt",
+        "Density": 1.2459111213071286,
+        "CN_Results": {
+            "LI-DEE": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 3.5761259632433995
+            },
+            "LI-BDE": {
+                "rmin": 3.55,
+                "CN_first_shell": 0.460154151953354
+            },
+            "LI-FSI": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 0.502694252858044
+            },
+            "LI-PF6": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 0.023942449379764974
+            }
+        },
+        "Source": "nvt.dcd"
+    },
+    {
+        "Run": "run_10_0.83LiFSI+0.09LiBF4-1.2DME-1.8BDE",
+        "Density": 1.1924816378273881,
+        "CN_Results": {
+            "LI-DME": {
+                "rmin": 2.75,
+                "CN_first_shell": 3.8437735064192284
+            },
+            "LI-BDE": {
+                "rmin": 3.45,
+                "CN_first_shell": 0.6997103258071186
+            },
+            "LI-FSI": {
+                "rmin": 2.75,
+                "CN_first_shell": 0.5089570140512524
+            },
+            "LI-BF4": {
+                "rmin": 9.95,
+                "CN_first_shell": 3.2182983038229347
+            }
+        },
+        "Source": "npt.dcd"
+    },
+    {
+        "Run": "run_11_1LiFSI-0.17ISDN-1.8DME-2TTE",
+        "Density": 1.3348933379857877,
+        "CN_Results": {
+            "LI-DME": {
+                "rmin": 2.75,
+                "CN_first_shell": 3.9151991521426774
+            },
+            "LI-TTE": {
+                "rmin": 7.25,
+                "CN_first_shell": 11.765634465622904
+            },
+            "LI-ISDN": {
+                "rmin": 2.8500000000000005,
+                "CN_first_shell": 0.0036689678942524065
+            },
+            "LI-FSI": {
+                "rmin": 2.75,
+                "CN_first_shell": 0.2864859875192045
+            }
+        },
+        "Source": "npt.dcd"
+    },
+    {
+        "Run": "run_12_0.85LiFSI-0.15ISDN-1.2DME-3TTE",
+        "Density": 1.4402365992270707,
+        "CN_Results": {
+            "LI-DME": {
+                "rmin": 2.75,
+                "CN_first_shell": 3.5656565446618607
+            },
+            "LI-TTE": {
+                "rmin": 7.25,
+                "CN_first_shell": 18.979510338944316
+            },
+            "LI-FSI": {
+                "rmin": 2.75,
+                "CN_first_shell": 0.4824446675522555
+            }
+        },
+        "Source": "npt.dcd"
+    },
+    {
+        "Run": "run_13_LIFSI_DMC_BDE",
+        "Density": 1.3287280133988586,
+        "CN_Results": {
+            "LI-DMC": {
+                "rmin": 2.55,
+                "CN_first_shell": 2.7047323755316186
+            },
+            "LI-BDE": {
+                "rmin": 3.25,
+                "CN_first_shell": 0.3829721447091554
+            },
+            "LI-FSI": {
+                "rmin": 2.75,
+                "CN_first_shell": 0.28447491080248893
+            }
+        },
+        "Source": "npt.dcd"
+    },
+    {
+        "Run": "run_14_Standard_Carbonate_Electrolyte_(limetal.txt)",
+        "Density": 1.277906270705476,
+        "CN_Results": {
+            "LI-DMC": {
+                "rmin": 2.55,
+                "CN_first_shell": 1.4183086967760266
+            },
+            "LI-EC": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 0.6808427215246832
+            },
+            "LI-EMC": {
+                "rmin": 2.55,
+                "CN_first_shell": 0.9411489278101349
+            },
+            "LI-FEC": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 0.03724574090804496
+            },
+            "LI-FSI": {
+                "rmin": 2.75,
+                "CN_first_shell": 0.07958376001917984
+            },
+            "LI-PF6": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 0.06035669538882045
+            }
+        },
+        "Source": "npt.dcd"
+    },
+    {
+        "Run": "run_15_FSI-S1-BDEE",
+        "Density": 1.4791002877069859,
+        "CN_Results": {
+            "LI-BDEE": {
+                "rmin": 2.95,
+                "CN_first_shell": 0.2499564596467947
+            },
+            "LI-S1": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 3.411594144931232
+            },
+            "LI-FSI": {
+                "rmin": 2.75,
+                "CN_first_shell": 0.6316865349501243
+            }
+        },
+        "Source": "nvt.dcd"
+    },
+    {
+        "Run": "run_16_FSI-S2-BDEE",
+        "Density": 1.461482419402239,
+        "CN_Results": {
+            "LI-BDEE": {
+                "rmin": 3.05,
+                "CN_first_shell": 0.3186286542367925
+            },
+            "LI-S2": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 3.2540646041771537
+            },
+            "LI-FSI": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 0.9250509978558379
+            }
+        },
+        "Source": "nvt.dcd"
+    },
+    {
+        "Run": "run_17_FSI-S3-BDEE",
+        "Density": 1.5087721407282946,
+        "CN_Results": {
+            "LI-BDEE": {
+                "rmin": 3.1500000000000004,
+                "CN_first_shell": 0.5074400148308561
+            },
+            "LI-S3": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 2.9663880060594487
+            },
+            "LI-FSI": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 1.2143541410656877
+            }
+        },
+        "Source": "nvt.dcd"
+    },
+    {
+        "Run": "run_18_FSI-S4-BDEE",
+        "Density": 1.4533242508152309,
+        "CN_Results": {
+            "LI-BDEE": {
+                "rmin": 2.8500000000000005,
+                "CN_first_shell": 0.13098793565567265
+            },
+            "LI-S4": {
+                "rmin": 2.55,
+                "CN_first_shell": 3.6915266510809293
+            },
+            "LI-FSI": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 0.31832074788775827
+            }
+        },
+        "Source": "nvt.dcd"
+    },
+    {
+        "Run": "run_19_FSI-S5-BDEE",
+        "Density": 1.5377451311625716,
+        "CN_Results": {
+            "LI-BDEE": {
+                "rmin": 3.1500000000000004,
+                "CN_first_shell": 0.7336809343775346
+            },
+            "LI-S5": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 2.575327063658336
+            },
+            "LI-FSI": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 1.5241954564284876
+            }
+        },
+        "Source": "nvt.dcd"
+    },
+    {
+        "Run": "run_20_FSI-S6-BDEE",
+        "Density": 1.5303715658405754,
+        "CN_Results": {
+            "LI-BDEE": {
+                "rmin": 2.95,
+                "CN_first_shell": 0.22828159194216863
+            },
+            "LI-S6": {
+                "rmin": 2.55,
+                "CN_first_shell": 3.4307288815812282
+            },
+            "LI-FSI": {
+                "rmin": 2.75,
+                "CN_first_shell": 0.5906911863323432
+            }
+        },
+        "Source": "nvt.dcd"
+    },
+    {
+        "Run": "run_21_FSI-S7-BDEE",
+        "Density": 1.4188827002522335,
+        "CN_Results": {
+            "LI-BDEE": {
+                "rmin": 3.1500000000000004,
+                "CN_first_shell": 0.7455225243447432
+            },
+            "LI-S7": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 2.4840569916018005
+            },
+            "LI-FSI": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 1.5593592902983435
+            }
+        },
+        "Source": "nvt.dcd"
+    },
+    {
+        "Run": "run_22_FSI-S8-BDEE",
+        "Density": 1.4459827689605727,
+        "CN_Results": {
+            "LI-BDEE": {
+                "rmin": 3.1500000000000004,
+                "CN_first_shell": 0.7064188093575738
+            },
+            "LI-S8": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 2.529818574183903
+            },
+            "LI-FSI": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 1.6200803822445538
+            }
+        },
+        "Source": "nvt.dcd"
+    },
+    {
+        "Run": "run_23_FSI-S9-BDEE",
+        "Density": 1.438688698527718,
+        "CN_Results": {
+            "LI-BDEE": {
+                "rmin": 3.05,
+                "CN_first_shell": 0.9034331916607664
+            },
+            "LI-S9": {
+                "rmin": 2.75,
+                "CN_first_shell": 2.69619607996323
+            },
+            "LI-FSI": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 1.435878706378837
+            }
+        },
+        "Source": "nvt.dcd"
+    },
+    {
+        "Run": "run_24_FSI-S10-BDEE",
+        "Density": 1.5520291355788853,
+        "CN_Results": {
+            "LI-BDEE": {
+                "rmin": 3.1500000000000004,
+                "CN_first_shell": 1.4310137734258792
+            },
+            "LI-S10": {
+                "rmin": 2.75,
+                "CN_first_shell": 1.633188396509744
+            },
+            "LI-FSI": {
+                "rmin": 2.6500000000000004,
+                "CN_first_shell": 2.0977857854875506
+            }
+        },
+        "Source": "nvt.dcd"
+    }
+]

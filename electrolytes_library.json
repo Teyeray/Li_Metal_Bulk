@@ -1,0 +1,345 @@
+{
+    "components_metadata": {
+        "mw": {
+            "LiFSI": 187.07,
+            "LiPF6": 151.91,
+            "LiBF4": 93.75,
+            "DME": 90.12,
+            "DMC": 90.08,
+            "TTE": 232.09,
+            "DMSF": 127.14,
+            "DEE": 118.17,
+            "BDE": 190.14,
+            "ISDN": 236.14,
+            "EC": 88.06,
+            "EMC": 104.1,
+            "FEC": 106.05
+        },
+        "smiles": {
+            "LiFSI": "O=S(=O)(F)[N-]S(=O)(=O)F.[Li+]",
+            "LiPF6": "F[P-](F)(F)(F)(F)F.[Li+]",
+            "LiBF4": "F[B-](F)(F)F.[Li+]",
+            "DME": "COCCOC",
+            "DMC": "COC(=O)OC",
+            "TTE": "FC(F)C(F)(F)OCC(F)(F)C(F)F",
+            "DMSF": "CN(C)S(=O)(=O)F",
+            "DEE": "CCOCC OCC",
+            "BDE": "FCC(F)OCCOC(F)CF",
+            "ISDN": "O=[N+]([O-])OC1C2OCC1C(CO2)O[N+](=O)[O-]",
+            "EC": "O=C1OCCO1",
+            "EMC": "CCOC(=O)OC",
+            "FEC": "O=C1OCC(F)O1",
+            "BDEE": "FC(F)COCC(F)F",
+            "S1": "CN(C(F)(F)F)S(C)(=O)=O",
+            "S2": "CN(C)S(=O)(=O)C(F)(F)F",
+            "S3": "CN(CF)S(=O)(=O)C(F)(F)F",
+            "S4": "CN(C)S(=O)(=O)C(F)F",
+            "S5": "CN(C(F)F)S(=O)(=O)C(F)(F)F",
+            "S6": "CN(C(F)(F)F)S(=O)(=O)CF",
+            "S7": "CC(C)OS(=O)(=O)C(F)(F)F",
+            "S8": "CCOS(=O)(=O)C(F)(F)F",
+            "S9": "COS(=O)(=O)F",
+            "S10": "O=S(=O)(OC(F)F)C(F)(F)F"
+        }
+    },
+    "formulations": [
+        {
+            "name": "LiFSI:DME:TTE (1:1.2:3)",
+            "composition_weight_percent": {
+                "LiFSI": 19.23,
+                "DME": 23.08,
+                "TTE": 57.69
+            },
+            "molar_ratio": {
+                "LiFSI": 0.1692,
+                "DME": 0.4216,
+                "TTE": 0.4092
+            },
+            "total_moles_per_100g": 0.6075
+        },
+        {
+            "name": "2M LiFSI in DMSF?*",
+            "composition_weight_percent": {
+                "LiFSI": 15.85,
+                "DMSF": 84.15
+            },
+            "molar_ratio": {
+                "LiFSI": 0.1135,
+                "DMSF": 0.8865
+            },
+            "total_moles_per_100g": 0.7466
+        },
+        {
+            "name": "3M LiFSI in DMSF?*",
+            "composition_weight_percent": {
+                "LiFSI": 22.03,
+                "DMSF": 77.97
+            },
+            "molar_ratio": {
+                "LiFSI": 0.1611,
+                "DMSF": 0.8389
+            },
+            "total_moles_per_100g": 0.731
+        },
+        {
+            "name": "4M LiFSI in DMSF?*",
+            "composition_weight_percent": {
+                "LiFSI": 27.37,
+                "DMSF": 72.63
+            },
+            "molar_ratio": {
+                "LiFSI": 0.2039,
+                "DMSF": 0.7961
+            },
+            "total_moles_per_100g": 0.7176
+        },
+        {
+            "name": "(1LiFSI-1.2DEE)/BDE=3/2wt",
+            "composition_weight_percent": {
+                "LiFSI": 28.91,
+                "DEE": 34.69,
+                "BDE": 36.4
+            },
+            "molar_ratio": {
+                "LiFSI": 0.2416,
+                "DEE": 0.459,
+                "BDE": 0.2993
+            },
+            "total_moles_per_100g": 0.6395
+        },
+        {
+            "name": "(1LiFSI-1.0DEE)/BDE=3/2wt",
+            "composition_weight_percent": {
+                "LiFSI": 31.28,
+                "DEE": 31.28,
+                "BDE": 37.44
+            },
+            "molar_ratio": {
+                "LiFSI": 0.2659,
+                "DEE": 0.421,
+                "BDE": 0.3131
+            },
+            "total_moles_per_100g": 0.6288
+        },
+        {
+            "name": "(1LiFSI-1.2DEE)/BDE=3/2.8wt",
+            "composition_weight_percent": {
+                "LiFSI": 22.84,
+                "DEE": 27.41,
+                "BDE": 49.75
+            },
+            "molar_ratio": {
+                "LiFSI": 0.1983,
+                "DEE": 0.3767,
+                "BDE": 0.425
+            },
+            "total_moles_per_100g": 0.6157
+        },
+        {
+            "name": "(1LiFSI-1.2DEE)/BDE=3/3.3wt",
+            "composition_weight_percent": {
+                "LiFSI": 20.15,
+                "DEE": 24.18,
+                "BDE": 55.67
+            },
+            "molar_ratio": {
+                "LiFSI": 0.178,
+                "DEE": 0.3381,
+                "BDE": 0.4838
+            },
+            "total_moles_per_100g": 0.6051
+        },
+        {
+            "name": "(1LiFSI-0.07LiBF4-1.6DEE)/BDE=3/2wt",
+            "composition_weight_percent": {
+                "LiFSI": 23.33,
+                "DEE": 37.33,
+                "BDE": 37.71,
+                "LiBF4": 1.63
+            },
+            "molar_ratio": {
+                "LiFSI": 0.19,
+                "DEE": 0.4813,
+                "BDE": 0.3022,
+                "LiBF4": 0.0265
+            },
+            "total_moles_per_100g": 0.6563
+        },
+        {
+            "name": "(1LiFSI-0.04LiPF6-1.6DEE)/BDE=3/2wt",
+            "composition_weight_percent": {
+                "LiFSI": 23.41,
+                "DEE": 37.46,
+                "BDE": 38.19,
+                "LiPF6": 0.94
+            },
+            "molar_ratio": {
+                "LiFSI": 0.1928,
+                "DEE": 0.4883,
+                "BDE": 0.3094,
+                "LiPF6": 0.0095
+            },
+            "total_moles_per_100g": 0.6492
+        },
+        {
+            "name": "0.83LiFSI+0.09LiBF4-1.2DME-1.8BDE",
+            "composition_weight_percent": {
+                "LiFSI": 21.17,
+                "DME": 30.61,
+                "BDE": 45.92,
+                "LiBF4": 2.3
+            },
+            "molar_ratio": {
+                "LiFSI": 0.1574,
+                "DME": 0.4725,
+                "BDE": 0.336,
+                "LiBF4": 0.0341
+            },
+            "total_moles_per_100g": 0.7189
+        },
+        {
+            "name": "1LiFSI-0.17ISDN-1.8DME-2TTE",
+            "composition_weight_percent": {
+                "LiFSI": 20.12,
+                "DME": 36.22,
+                "TTE": 40.24,
+                "ISDN": 3.42
+            },
+            "molar_ratio": {
+                "LiFSI": 0.1542,
+                "DME": 0.5764,
+                "TTE": 0.2486,
+                "ISDN": 0.0208
+            },
+            "total_moles_per_100g": 0.6973
+        },
+        {
+            "name": "0.85LiFSI-0.15ISDN-1.2DME-3TTE",
+            "composition_weight_percent": {
+                "LiFSI": 16.35,
+                "DME": 23.08,
+                "TTE": 57.69
+            },
+            "molar_ratio": {
+                "LiFSI": 0.1476,
+                "DME": 0.4326,
+                "TTE": 0.4198
+            },
+            "total_moles_per_100g": 0.5921
+        },
+        {
+            "name": "LIFSI:DMC:BDE",
+            "composition_weight_percent": {
+                "LiFSI": 17.25,
+                "BDE": 39.76,
+                "DMC": 42.99
+            },
+            "molar_ratio": {
+                "LiFSI": 0.1184,
+                "BDE": 0.2686,
+                "DMC": 0.613
+            },
+            "total_moles_per_100g": 0.7786
+        },
+        {
+            "name": "Standard Carbonate Electrolyte (limetal.txt)",
+            "composition_weight_percent": {
+                "LiFSI": 10,
+                "LiPF6": 5,
+                "EC": 30,
+                "DMC": 30,
+                "EMC": 20,
+                "FEC": 5
+            },
+            "molar_ratio": {
+                "LiFSI": 0.0535,
+                "LiPF6": 0.0329,
+                "EC": 0.3409,
+                "DMC": 0.3333,
+                "EMC": 0.1922,
+                "FEC": 0.0472
+            },
+            "total_moles_per_100g": 0.9994
+        },
+        {
+            "name": "FSI-S1-BDEE",
+            "molar_ratio": {
+                "LiFSI": 0.0805,
+                "S1": 0.3065,
+                "BDEE": 0.613
+            }
+        },
+        {
+            "name": "FSI-S2-BDEE",
+            "molar_ratio": {
+                "LiFSI": 0.0805,
+                "S2": 0.3065,
+                "BDEE": 0.613
+            }
+        },
+        {
+            "name": "FSI-S3-BDEE",
+            "molar_ratio": {
+                "LiFSI": 0.08789999999999999,
+                "S3": 0.304,
+                "BDEE": 0.6081
+            }
+        },
+        {
+            "name": "FSI-S4-BDEE",
+            "molar_ratio": {
+                "LiFSI": 0.0729,
+                "S4": 0.309,
+                "BDEE": 0.6181
+            }
+        },
+        {
+            "name": "FSI-S5-BDEE",
+            "molar_ratio": {
+                "LiFSI": 0.09519999999999999,
+                "S5": 0.3016,
+                "BDEE": 0.6032
+            }
+        },
+        {
+            "name": "FSI-S6-BDEE",
+            "molar_ratio": {
+                "LiFSI": 0.08789999999999999,
+                "S6": 0.304,
+                "BDEE": 0.6081
+            }
+        },
+        {
+            "name": "FSI-S7-BDEE",
+            "molar_ratio": {
+                "LiFSI": 0.0867,
+                "S7": 0.3044,
+                "BDEE": 0.6089
+            }
+        },
+        {
+            "name": "FSI-S8-BDEE",
+            "molar_ratio": {
+                "LiFSI": 0.0809,
+                "S8": 0.3064,
+                "BDEE": 0.6127
+            }
+        },
+        {
+            "name": "FSI-S9-BDEE",
+            "molar_ratio": {
+                "LiFSI": 0.0533,
+                "S9": 0.3156,
+                "BDEE": 0.6311
+            }
+        },
+        {
+            "name": "FSI-S10-BDEE",
+            "molar_ratio": {
+                "LiFSI": 0.08990000000000001,
+                "S10": 0.3034,
+                "BDEE": 0.6067
+            }
+        }
+    ]
+}
